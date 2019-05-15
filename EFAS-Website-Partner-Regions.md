@@ -1,5 +1,7 @@
 The EFAS partner regions are displayed on the [website](https://www.efas.eu/efas_frontend/#/home) (you can view the layer without a login by selecting 'EFAS Partner Regions' from the 'Static' menu tab - see screenshot below).
 
+![](https://github.com/esowc/gis_dissolve_tool/blob/master/EFAS_partnerRegions.png?raw=true)
+
 This layer shows the spatial coverage of the EFAS partners, it is to partners within this coverage that our dissemination centre will issue flood notifications. The layer has 3 colours which correspond to the responsible local dissemination centre:
 
 Yellow = notifications disseminated by the Swedish Hydro- Meteorological Institute (SMHI)
