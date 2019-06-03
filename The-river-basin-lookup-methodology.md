@@ -12,3 +12,4 @@ The workflow is as follows:
 3) Using the selected river basin, intersect it with the individual (un-dissolved) partner regions shapefile. Identify those partner regions which lie within the river basin. 
 4) Extract the partner ID for each of these partner regions which intersect the river basin and assign them to the 'MOUids_all' attribute of the 5km grid point
 
+![](https://github.com/esowc/gis_dissolve_tool/blob/master/riverBasin_lookup_schematic.png)
